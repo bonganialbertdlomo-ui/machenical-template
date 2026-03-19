@@ -1,0 +1,139 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    /* overflow-y: hidden; */
+}
+
+nav {
+    background-color: #111111;
+}
+
+.hero{
+    /* border-width: 2px;
+    border-style: solid; */
+    /* border-color: red; */
+    height: 86.9vh;
+    width: 100%;
+    display: flex;
+    
+}
+
+.cover-page{
+    /* border-width: 2px;
+    border-style: solid; */
+    /* border-color: red; */
+    height: 80vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.Mzansi h2{
+    font-size: 50px;
+}
+
+.cover-page p{
+    width: 20%;
+    height: 70%;
+    font-size: 25px;
+     padding: 30px 20px;
+    color:black;
+    margin:60px 0px 30px;
+    backdrop-filter: blur(5px); 
+}
+
+#carX{
+  color: rgb(43, 37, 37);
+}
+
+.Mzan{
+    color: rgb(133, 199, 133);
+}
+
+.lead{
+    color: rgb(212, 109, 109);
+}
+
+main{
+    /* border-width: 2px;
+    border-style: solid; */
+    /* border-color: red; */
+    height: 80vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+main h2{
+    /* border-color: lime; */
+    /* border-width: 2px;
+    border-style: solid; */
+    padding: 30px 0px;
+    color:red;
+}
+
+main p{
+    width: 50%;
+    height: 60%;
+   /* border-color: lime; */
+    /* border-width: 2px;
+    border-style: solid; */
+    padding: 30px 20px;
+    color:black;
+    margin:60px 0px 30px;
+    backdrop-filter: blur(5px); 
+}
+
+
+ul {
+  list-style-type: none;
+  width: fit-content;
+  margin: 0 auto;
+  padding: 0 auto;
+  overflow: hidden;
+  
+}
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  background-color: #111111;
+}
+
+h1 {
+    text-align: left;
+    position: left;
+    color: white;
+}
+
+body {
+    background-image: url(./images/cover\ page\ 1.jpeg);
+    background-size: cover;
+}
+
+h2 {
+    color: whitesmoke;
+}
+
+p{
+    color: black;
+}
+
+.services img {
+    width: 300px;
+    height: 300px;
+    margin: auto;
+}
